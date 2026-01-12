@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Chat Realtime";
+}
+
+<h2>💬 Chat Realtime</h2>
+
+<input id="conversationId" placeholder="ConversationId" />
+<button onclick="join()">Join</button>
+
+<hr />
+
+<div id="chatBox"
+     style="border:1px solid #ccc; height:300px; overflow:auto; padding:10px">
+</div>
+
+<br />
+
+<input id="messageInput" placeholder="Nhập tin nhắn..." />
+<button onclick="send()">Send</button>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+    <script src="~/js/chat.js"></script>
+}
